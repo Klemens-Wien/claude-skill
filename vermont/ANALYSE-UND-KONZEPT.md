@@ -98,12 +98,12 @@ Nach deiner Referenz („The Verdant“, HALDEN), für **alle Produkte** gleichz
 - **Ausgeblendet** (im Editor jederzeit wieder einschaltbar): Kategorie über dem Titel, „Auf Lager“, Liefer-Box, Trust-Icons und der Express-Checkout-Button. Shop Pay, Apple Pay und PayPal stehen an der Kasse weiter zur Verfügung.
 - Alles hängt an einem Schalter: **Produktinformationen → „Editorial-Layout“**.
 
-**Status:** Die Änderungen liegen als **nicht gespeicherte Entwurfs-Änderungen** im Theme. Kein Besucher sieht sie. Nichts ist gespeichert oder veröffentlicht.
+**Status:** Gespeichert im neuen, **unveröffentlichten** Theme „VERMONT – Redesign (Entwicklung)“. Der Live-Shop ist unverändert, und nichts ist veröffentlicht.
 
 ---
 
 ## Nächste Schritte (deine Entscheidung nötig)
-1. **Sichere Entwicklungskopie:** Der Shop hat das Limit von 20 Themes erreicht. Wenn du mir ein bis zwei alte Themes zum Löschen freigibst (z. B. die drei „Tinker“-Kopien vom September), lege ich die Kopie „VERMONT – Redesign (Entwicklung)“ an und arbeite nur darin. Alternativ kann ich die Entwürfe im aktuellen Theme speichern. Auch dann bleiben sie unsichtbar, bis du „Veröffentlichen“ freigibst.
+1. ~~Sichere Entwicklungskopie~~ – erledigt: „VERMONT – Redesign (Entwicklung)“. Alle weiteren Arbeiten passieren nur dort.
 2. **Hero „Atemfenster“** als MotionSites-Prototyp bauen, danach die schlanke Startseite.
 3. **Kollektionsseiten** auf das neue Kartensystem umstellen.
 4. **Bilder:** Liste der 8 bis 10 Produkte, deren erstes Bild ausgetauscht werden sollte.
