@@ -113,7 +113,7 @@ Nach deiner Referenz („The Verdant“, HALDEN), für **alle Produkte** gleichz
 ## Stand 17. Dezember 2026 (abends)
 
 - **Live:** „VERMONT – Redesign (Entwicklung)“ mit der neuen Produktseite.
-- **Gespeichert, wartet auf Freigabe zum Veröffentlichen:** die neue Startseite.
+- **Veröffentlicht (live):** die neue Startseite.
   - **Hero „Atemfenster“:** Zwischen VER und MONT öffnet sich eine Linie zu einem Bogenfenster mit der Kerzennische. Danach blenden die Zeile „Atme aus. Spür die Ruhe.“ und der Button ein. Die Animation läuft nur mit CSS, ohne JavaScript, und berücksichtigt „weniger Bewegung“.
   - **„Finde dein Ritual“:** 4 Kacheln im Hochformat (Abendritual, Duft & Aroma, Massage, Gesicht & Schlaf).
   - **„Lieblingsstücke“:** 4 Produkte. Das doppelte Raster „Geschenkideen“ ist entfernt.
@@ -122,4 +122,7 @@ Nach deiner Referenz („The Verdant“, HALDEN), für **alle Produkte** gleichz
   - **„Ruhe beginnt im Kleinen“** (Über VERMONT).
   - **Ausgeblendet (nicht gelöscht):** alter Hero, Highlight-Kasten, Weihnachts-Block, 4-Schritte-Anleitung, FAQ.
   - **Produktkarten:** Steinfläche hinter den Bildern. Das Herz erscheint auf dem Desktop erst beim Hover.
-- **Offen:** Kollektionsseiten-Feinschliff. Erste Produktbilder vereinheitlichen (eigene Fotos nötig). Auf einem echten iPhone prüfen, wie App-Leiste und Sticky-Kaufleiste zusammenspielen.
+- **Kollektionsseiten (live):** Bildband oben, Titel und Beschreibung ruhig darunter auf Creme statt weißer Schrift auf abgedunkeltem Bild. Mehr Luft im Produktraster.
+- **Produktseite (live):** Bei Produkten ohne Story-Überschrift bleibt keine leere Fläche mehr.
+- **Mobil:** Die Sticky-Kaufleiste sitzt laut Code automatisch über der App-Leiste. Auf einem echten iPhone ist das noch nicht geprüft.
+- **Offen:** Die ersten Produktbilder vereinheitlichen (dafür braucht es eigene Fotos).
