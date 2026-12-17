@@ -125,4 +125,5 @@ Nach deiner Referenz („The Verdant“, HALDEN), für **alle Produkte** gleichz
 - **Kollektionsseiten (live):** Bildband oben, Titel und Beschreibung ruhig darunter auf Creme statt weißer Schrift auf abgedunkeltem Bild. Mehr Luft im Produktraster.
 - **Produktseite (live):** Bei Produkten ohne Story-Überschrift bleibt keine leere Fläche mehr.
 - **Mobil:** Die Sticky-Kaufleiste sitzt laut Code automatisch über der App-Leiste. Auf einem echten iPhone ist das noch nicht geprüft.
+- **Buttons (live):** überall eckig (2 px), passend zur Produktseite.
 - **Offen:** Die ersten Produktbilder vereinheitlichen (dafür braucht es eigene Fotos).
