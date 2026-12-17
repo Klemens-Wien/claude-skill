@@ -107,3 +107,19 @@ Nach deiner Referenz („The Verdant“, HALDEN), für **alle Produkte** gleichz
 2. **Hero „Atemfenster“** als MotionSites-Prototyp bauen, danach die schlanke Startseite.
 3. **Kollektionsseiten** auf das neue Kartensystem umstellen.
 4. **Bilder:** Liste der 8 bis 10 Produkte, deren erstes Bild ausgetauscht werden sollte.
+
+---
+
+## Stand 17. Dezember 2026 (abends)
+
+- **Live:** „VERMONT – Redesign (Entwicklung)“ mit der neuen Produktseite.
+- **Gespeichert, wartet auf Freigabe zum Veröffentlichen:** die neue Startseite.
+  - **Hero „Atemfenster“:** Zwischen VER und MONT öffnet sich eine Linie zu einem Bogenfenster mit der Kerzennische. Danach blenden die Zeile „Atme aus. Spür die Ruhe.“ und der Button ein. Die Animation läuft nur mit CSS, ohne JavaScript, und berücksichtigt „weniger Bewegung“.
+  - **„Finde dein Ritual“:** 4 Kacheln im Hochformat (Abendritual, Duft & Aroma, Massage, Gesicht & Schlaf).
+  - **„Lieblingsstücke“:** 4 Produkte. Das doppelte Raster „Geschenkideen“ ist entfernt.
+  - **„Kleine Rituale, große Wirkung“:** jetzt mit dem Diffuser-Bild.
+  - **„Schenken nach Budget“:** neue Typo-Liste auf die drei Budget-Kollektionen, mit echter Produktanzahl.
+  - **„Ruhe beginnt im Kleinen“** (Über VERMONT).
+  - **Ausgeblendet (nicht gelöscht):** alter Hero, Highlight-Kasten, Weihnachts-Block, 4-Schritte-Anleitung, FAQ.
+  - **Produktkarten:** Steinfläche hinter den Bildern. Das Herz erscheint auf dem Desktop erst beim Hover.
+- **Offen:** Kollektionsseiten-Feinschliff. Erste Produktbilder vereinheitlichen (eigene Fotos nötig). Auf einem echten iPhone prüfen, wie App-Leiste und Sticky-Kaufleiste zusammenspielen.
