@@ -127,8 +127,10 @@ Nach deiner Referenz („The Verdant“, HALDEN), für **alle Produkte** gleichz
 - **Mobil:** Die Sticky-Kaufleiste sitzt laut Code automatisch über der App-Leiste. Auf einem echten iPhone ist das noch nicht geprüft.
 - **Buttons (live):** überall eckig (2 px), passend zur Produktseite.
 - **Produktseite mobil (live, 20:41):** Optionen wie Duft oder Größe stehen in zwei gleich breiten Spalten. Farben bleiben runde Farbfelder.
+- **Produktbilder (live):** Bei 5 Produkten steht ein vorhandenes, ruhigeres Bild jetzt an erster Stelle: Duftkerze, Lotus-Räucherbrunnen, 3D-Schlafmaske, Flammen-Diffuser, Zen-Räucherstäbchenhalter. Nur die Reihenfolge wurde geändert, nichts wurde gelöscht.
+- **Empfehlungen geprüft (live):** Alle 36 Produkte liefern 4 Empfehlungen.
 - **Offen:**
-  - Die ersten Produktbilder vereinheitlichen (dafür braucht es eigene Fotos).
+  - Eigene Fotos für Mund-Pflaster, Augenmassage-Stift und Akupressur-Set.
   - Sticky-Kaufleiste und App-Leiste auf einem echten iPhone prüfen.
   - „Das könnte dir auch gefallen“ zeigt im Screenshot nur Platzhalter. Live prüfen, ob die Produkte nachladen.
 - **Rückweg:** Das alte Theme „VERMONT – Überarbeitung (Entwurf)“ liegt unveröffentlicht im Shop und lässt sich jederzeit wieder veröffentlichen.
