@@ -126,4 +126,9 @@ Nach deiner Referenz („The Verdant“, HALDEN), für **alle Produkte** gleichz
 - **Produktseite (live):** Bei Produkten ohne Story-Überschrift bleibt keine leere Fläche mehr.
 - **Mobil:** Die Sticky-Kaufleiste sitzt laut Code automatisch über der App-Leiste. Auf einem echten iPhone ist das noch nicht geprüft.
 - **Buttons (live):** überall eckig (2 px), passend zur Produktseite.
-- **Offen:** Die ersten Produktbilder vereinheitlichen (dafür braucht es eigene Fotos).
+- **Produktseite mobil (live, 20:41):** Optionen wie Duft oder Größe stehen in zwei gleich breiten Spalten. Farben bleiben runde Farbfelder.
+- **Offen:**
+  - Die ersten Produktbilder vereinheitlichen (dafür braucht es eigene Fotos).
+  - Sticky-Kaufleiste und App-Leiste auf einem echten iPhone prüfen.
+  - „Das könnte dir auch gefallen“ zeigt im Screenshot nur Platzhalter. Live prüfen, ob die Produkte nachladen.
+- **Rückweg:** Das alte Theme „VERMONT – Überarbeitung (Entwurf)“ liegt unveröffentlicht im Shop und lässt sich jederzeit wieder veröffentlichen.
