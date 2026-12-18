@@ -176,3 +176,17 @@ Gespeichert im Theme (wartet auf Veröffentlichung):
 Geprüft und unverändert gelassen:
 - Mengenrabatt-Hinweis auf der Produktseite stimmt (aktive automatische Rabatte 15 % ab 2, 20 % ab 3 Stück).
 - Galerie auf dem Desktop ist bereits mitlaufend (sticky), Produktkarten zeigen beim Darüberfahren schon ein zweites Bild.
+
+## Hero-Schriftzug „Licht im Bogen“ (18.12.2026)
+
+Auf Wunsch entfernt: das Bild im Schriftzug VERMONT (kein Ersatzbild, keine Bildmaske). Die Einstellungen „Fensterbild“ und „Fokus“ sind aus dem Hero-Abschnitt entfernt; die Bilddatei selbst bleibt in den Shop-Dateien.
+
+Neuer Effekt (nur CSS, kein JavaScript):
+- Schriftzug als geschlossenes Wort in Cormorant, Verlauf Anthrazit → warmes Umbra wie vertiefter Stein, feine helle Unterkante, weicher Schatten.
+- Erscheinen: Laufweite zieht sich von weit auf normal zusammen, Unschärfe löst sich; danach ein einzelner warmer Lichtreflex durch die Buchstaben.
+- Haarfeiner Rundbogen in Sand (#B8A58A) steigt hinter dem Wort auf und läuft über den Buchstaben aus (inspiriert von beleuchteten Travertin-Bögen).
+- Warmer, sehr leiser Lichthof hinter dem Wort.
+- „Bewegung reduzieren“: sofort Endzustand.
+- Hintergrundbild lädt jetzt mit hoher Priorität (vorher das Bild im Schriftzug).
+
+Getestet mit Playwright: 375, 390, 430, 820, 1440 px – kein horizontales Scrollen, Schriftzug vollständig sichtbar.
