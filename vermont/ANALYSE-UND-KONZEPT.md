@@ -160,3 +160,19 @@ Gespeichert im Live-Theme, wartet auf Veröffentlichung. Der Grundeffekt (Hero �
 - **Fehler behoben:** Die Vertrauensleiste machte die Seite am Handy breiter als den Bildschirm. Das Bild der Lotus-Kampagne füllt jetzt seinen Rahmen.
 - **Übrige Sections am Handy:** niedrigere Bilder, ruhigere Produktkarten ohne Schnellansicht-Icon, vollständige Produktnamen, Abendritual linksbündig, Vertrauensleiste 2×2, Footer-Links zweispaltig.
 - **Getestet:** 320, 375, 390 und 430 px im Live-Shop.
+
+## Premium Brand Experience – Feinschliff Shop-Seiten (18.12.2026)
+
+Prüfung: Kategorieseite, Produktseite, Warenkorb-Drawer, Warenkorbseite, Menü und Suche auf 320/390/820/1440 px. Keine Seite ist breiter als der Bildschirm.
+
+Gespeichert im Theme (wartet auf Veröffentlichung):
+- Filter und Sortierung auf dem Handy in einer Zeile (große Tippflächen, Beschriftung „Sortieren“ bleibt für Screenreader erhalten).
+- Upsell-Button im Warenkorb läuft nicht mehr aus seinem Rahmen; ruhigere Abstände.
+- Konfetti beim Hinzufügen zum Warenkorb abgeschaltet (Theme-Einstellung, jederzeit wieder einschaltbar).
+- Fehlendes Leerzeichen „Inkl. MwSt. Versand wird an der Kasse berechnet.“ ergänzt.
+- Suchergebnisse für Seiten: Absätze laufen nicht mehr zusammen („Kleinen Hallo“).
+- Buttons: dezenter Schatten beim Darüberfahren, kurzes Eindrücken beim Klick; aus bei „Bewegung reduzieren“.
+
+Geprüft und unverändert gelassen:
+- Mengenrabatt-Hinweis auf der Produktseite stimmt (aktive automatische Rabatte 15 % ab 2, 20 % ab 3 Stück).
+- Galerie auf dem Desktop ist bereits mitlaufend (sticky), Produktkarten zeigen beim Darüberfahren schon ein zweites Bild.
