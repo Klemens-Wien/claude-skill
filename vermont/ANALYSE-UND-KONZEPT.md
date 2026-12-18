@@ -190,3 +190,11 @@ Neuer Effekt (nur CSS, kein JavaScript):
 - Hintergrundbild lädt jetzt mit hoher Priorität (vorher das Bild im Schriftzug).
 
 Getestet mit Playwright: 375, 390, 430, 820, 1440 px – kein horizontales Scrollen, Schriftzug vollständig sichtbar.
+
+## Referenzbilder umgesetzt (18.12.2026)
+
+Referenzen des Kunden: Travertin-Spa mit beleuchteten Bögen, Interior-Hero mit Bogenfenster („Scroll to Discover“), Mobile-Shop mit kursiven Serifen-Akzenten. Daraus abgeleitet, nicht kopiert:
+- Rundbogen als durchgehende Bildsprache: Kategorien (Desktop) als Bogenreihe, „Ruhe beginnt mit kleinen Momenten“ und „Eine Marke. Eine Idee.“ mit Bogenabschluss; am Handy flacherer Bogen.
+- Hero: zweiter Satz kursiv („Atme aus. *Komm bei dir an.*“, echte Cormorant-Kursive wird jetzt geladen); dezenter Scroll-Hinweis „Entdecken“ nur auf großen Bildschirmen (im Editor änderbar oder leer = aus).
+- Produktseiten: Akkordeon-Titel in Cormorant statt grauer Systemschrift; Farbfelder heben sich beim Darüberfahren minimal.
+- Bildprüfung: Diffuser-Foto stand zweimal auf der Startseite (Kategorie + Markenabschnitt) → Markenabschnitt zeigt jetzt das vorhandene Bild mit Kerzen, Steinen und Duftstäbchen.
