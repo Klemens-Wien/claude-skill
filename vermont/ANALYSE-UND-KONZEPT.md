@@ -198,3 +198,4 @@ Referenzen des Kunden: Travertin-Spa mit beleuchteten Bögen, Interior-Hero mit 
 - Hero: zweiter Satz kursiv („Atme aus. *Komm bei dir an.*“, echte Cormorant-Kursive wird jetzt geladen); dezenter Scroll-Hinweis „Entdecken“ nur auf großen Bildschirmen (im Editor änderbar oder leer = aus).
 - Produktseiten: Akkordeon-Titel in Cormorant statt grauer Systemschrift; Farbfelder heben sich beim Darüberfahren minimal.
 - Bildprüfung: Diffuser-Foto stand zweimal auf der Startseite (Kategorie + Markenabschnitt) → Markenabschnitt zeigt jetzt das vorhandene Bild mit Kerzen, Steinen und Duftstäbchen.
+- Neues Bild vom Kunden (Travertin-Spa mit beleuchteten Bögen) als „vermont-travertin-boegen.jpg“ hochgeladen und im Abschnitt „Dein Zuhause. Dein Rückzugsort.“ eingesetzt (vorher Wohnzimmerbild 7A4CB3CA, bleibt in den Dateien). Auflösung nur 800 px – größere Version wäre besser.
