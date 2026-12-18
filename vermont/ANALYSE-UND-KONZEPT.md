@@ -134,3 +134,20 @@ Nach deiner Referenz („The Verdant“, HALDEN), für **alle Produkte** gleichz
   - Sticky-Kaufleiste und App-Leiste auf einem echten iPhone prüfen.
   - „Das könnte dir auch gefallen“ zeigt im Screenshot nur Platzhalter. Live prüfen, ob die Produkte nachladen.
 - **Rückweg:** Das alte Theme „VERMONT – Überarbeitung (Entwurf)“ liegt unveröffentlicht im Shop und lässt sich jederzeit wieder veröffentlichen.
+
+---
+
+## Startseite – Premium-Überarbeitung (18. Dezember 2026)
+
+Gespeichert im Live-Theme, wartet auf Veröffentlichung. Der Grundeffekt (Hero „Atemfenster“) bleibt unverändert.
+
+- **Hero:** „Atme aus. Komm bei dir an.“, neuer Text, Button „Die Welt von VERMONT entdecken“. Größere, klarere Überschrift. Auf dem Handy ist der Hero kompakter, sodass der Button ohne Scrollen sichtbar ist.
+- **Kategorien:** wieder 5 (Abendritual, Geschenkideen, Massage, Duft & Aroma, Gesicht & Schlaf). Desktop 5 Hochformate, Handy 1 große und 4 kleine Kacheln.
+- **Unsere Favoriten:** ruhigere Karten, Preis in der Grundschrift.
+- **Lotus-Räucherbrunnen:** neue Section „Produkt-Kampagne“ mit großem Bild, kurzem Text, echtem Preis und einem Button. Die alte Highlight-Section ist ausgeblendet, nicht gelöscht.
+- **Philosophie:** „Ruhe beginnt mit kleinen Momenten.“ mit den drei Werten.
+- **Inspiration:** „Dein Zuhause. Dein Rückzugsort.“ als ganzjähriges Bildband. Es ist die frühere Weihnachts-Section, weiterhin austauschbar.
+- **Geschenke:** „Schenken nach Budget“ dient der Orientierung. „Kleine Aufmerksamkeiten“ zeigt 4 konkrete Geschenke, ohne die Produkte aus „Unsere Favoriten“ zu wiederholen (neue Einstellung „Doppelte Produkte vermeiden“).
+- **Abendritual:** kompakt in vier Schritten, mit Sicherheitshinweis.
+- **Über VERMONT:** „Eine Marke. Eine Idee. Mehr Ruhe im Alltag.“
+- **Vertrauen:** sachliche Leiste mit Versand, Widerruf, Zahlung und Kontakt. Keine Bewertungen, da keine echten vorliegen. Die alte Bewertungs-Section mit Beispielnamen bleibt ausgeblendet.
