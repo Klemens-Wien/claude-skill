@@ -151,3 +151,12 @@ Gespeichert im Live-Theme, wartet auf Veröffentlichung. Der Grundeffekt (Hero �
 - **Abendritual:** kompakt in vier Schritten, mit Sicherheitshinweis.
 - **Über VERMONT:** „Eine Marke. Eine Idee. Mehr Ruhe im Alltag.“
 - **Vertrauen:** sachliche Leiste mit Versand, Widerruf, Zahlung und Kontakt. Keine Bewertungen, da keine echten vorliegen. Die alte Bewertungs-Section mit Beispielnamen bleibt ausgeblendet.
+
+## Mobile Startseite (18. Dezember 2026, live)
+
+- **Hero:** Das Bogen-Interieur liegt als Hintergrundbild hinter dem Hero, mit heller Schicht für die Lesbarkeit. Am Handy steht der Schriftzug VER + Bogenfenster + MONT in einer Zeile. Die Überschrift bricht nach „Atme aus.“ um, der Button ist kompakt. Im Theme-Editor sind Hintergrundbild, Ausschnitt und Helligkeit einstellbar.
+- **Ankündigungsleiste am Handy:** eine wechselnde Nachricht statt eines Laufbands. Am Desktop bleibt das Laufband.
+- **Untere Navigation:** Die Felder füllen die volle Breite.
+- **Fehler behoben:** Die Vertrauensleiste machte die Seite am Handy breiter als den Bildschirm. Das Bild der Lotus-Kampagne füllt jetzt seinen Rahmen.
+- **Übrige Sections am Handy:** niedrigere Bilder, ruhigere Produktkarten ohne Schnellansicht-Icon, vollständige Produktnamen, Abendritual linksbündig, Vertrauensleiste 2×2, Footer-Links zweispaltig.
+- **Getestet:** 320, 375, 390 und 430 px im Live-Shop.
