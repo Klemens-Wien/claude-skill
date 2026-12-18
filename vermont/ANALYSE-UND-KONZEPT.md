@@ -199,3 +199,17 @@ Referenzen des Kunden: Travertin-Spa mit beleuchteten Bögen, Interior-Hero mit 
 - Produktseiten: Akkordeon-Titel in Cormorant statt grauer Systemschrift; Farbfelder heben sich beim Darüberfahren minimal.
 - Bildprüfung: Diffuser-Foto stand zweimal auf der Startseite (Kategorie + Markenabschnitt) → Markenabschnitt zeigt jetzt das vorhandene Bild mit Kerzen, Steinen und Duftstäbchen.
 - Neues Bild vom Kunden (Travertin-Spa mit beleuchteten Bögen) als „vermont-travertin-boegen.jpg“ hochgeladen und im Abschnitt „Dein Zuhause. Dein Rückzugsort.“ eingesetzt (vorher Wohnzimmerbild 7A4CB3CA, bleibt in den Dateien). Auflösung nur 800 px – größere Version wäre besser.
+
+## Finaler Qualitätsdurchgang (18.12.2026)
+
+Automatisierter Test (Playwright, live): 64 Seiten (36 Produkte, 10 Kollektionen, 8 Seiten, Rechtstexte, Warenkorb, Suche) auf 390 px und 1440 px.
+- Alle Seiten Status 200, keine JavaScript-Fehler, kein horizontales Scrollen, keine fehlenden Bilder, je genau eine H1, Meta-Beschreibung überall vorhanden.
+- 362 interne Links geprüft: keiner defekt.
+- Kaufweg: Variante wählen → Warenkorb (richtige Variante, richtiger Preis) → „Zur Kasse“ leitet korrekt an den Shopify-Checkout weiter (Checkout-Seite selbst aus der Testumgebung nicht erreichbar).
+- Behoben: 5 Stimmungsbilder ohne Alt-Text (Startseite, Über Vermont) → Bildbeschreibungen ergänzt.
+
+Braucht Eingabe des Shopbetreibers (nicht selbst geändert, da Rechtstexte bzw. Zusagen):
+- Widerrufsbelehrung bricht mitten im Satz ab („…spätestens binnen vierzehn“). Es fehlen Rücksendepflicht, Rücksendekosten, Wertersatz und Muster-Widerrufsformular.
+- AGB nennen die Domain „vermont-rituale.com“, verbunden ist nur vermont-8872.myshopify.com.
+- Antwortzeit uneinheitlich: Kontaktseite „innerhalb von 24 Stunden“, Kontakt-Richtlinie und Vertrauensleiste „1–2 Werktage“.
+- Impressum: ggf. UID-Nummer / GISA-Zahl / Gewerbebehörde ergänzen, falls zutreffend.
