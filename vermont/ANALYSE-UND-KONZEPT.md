@@ -213,3 +213,11 @@ Braucht Eingabe des Shopbetreibers (nicht selbst geändert, da Rechtstexte bzw. 
 - AGB nennen die Domain „vermont-rituale.com“, verbunden ist nur vermont-8872.myshopify.com.
 - Antwortzeit uneinheitlich: Kontaktseite „innerhalb von 24 Stunden“, Kontakt-Richtlinie und Vertrauensleiste „1–2 Werktage“.
 - Impressum: ggf. UID-Nummer / GISA-Zahl / Gewerbebehörde ergänzen, falls zutreffend.
+
+## Motion-Pass (Premium Visual Experience)
+- Hero: Hintergrund in eigener Ebene mit sehr leichtem Parallax (GSAP, bestehendes motion.js, Faktor 0.14) plus langsamem Zoom 1 → 1.045 über 38 s.
+- Hero-Texte gestaffelt: Überschrift 1.25 s, kursiver Akzent „Komm bei dir an.“ 1.55 s, Untertitel 1.85 s, Button 2.05 s (fade + 16 px + leichter Blur).
+- Bild-Hover (nur Geräte mit Maus): Zoom 1.035, 1.4 s, gleiche Kurve auf Kategorien, Story-, Über-uns- und Saisonbildern. Pfeil in Textlinks rückt 4 px.
+- Akkordeons (Produktseite, FAQ): Inhalt blendet weich ein.
+- Warenkorb-Zähler pulsiert kurz nach „In den Warenkorb“ (ein Listener auf cart:added).
+- prefers-reduced-motion: alle neuen Animationen aus.
