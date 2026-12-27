@@ -221,3 +221,12 @@ Braucht Eingabe des Shopbetreibers (nicht selbst geändert, da Rechtstexte bzw. 
 - Akkordeons (Produktseite, FAQ): Inhalt blendet weich ein.
 - Warenkorb-Zähler pulsiert kurz nach „In den Warenkorb“ (ein Listener auf cart:added).
 - prefers-reduced-motion: alle neuen Animationen aus.
+
+## Klares Kachel-Design (27.12.2026, gespeichert, noch nicht veröffentlicht)
+- Neue Datei `assets/design.css`, geladen nach app.css. Zum Abschalten die eine Zeile in `layout/theme.liquid` entfernen.
+- Überschriften in Inter 600; VERMONT-Schriftzug, Logo und Unterschrift bleiben Cormorant (`--font-serif`).
+- Abschnitte und Bilder als runde Kacheln, Pillen-Knöpfe, Header/Filterleiste/Kaufleiste im Milchglas-Look. Die Rundbögen an Bildern sind damit ersetzt.
+- Hintergrund: zwei weiche Sand-Lichtflächen, 24 s und 30 s, nur transform; aus bei prefers-reduced-motion.
+- Produktkarten: warmer Studioton hinter Freistellern (mix-blend-mode: multiply).
+- Footer-Schriftzug mittig (Scroll-Drift entfernt), Cursor-Effekt aus.
+- Sicherung: Theme 212048249172 „VERMONT – Sicherung vor Premium-Pass (20.12.2026)“.
