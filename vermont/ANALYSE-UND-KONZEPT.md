@@ -237,5 +237,5 @@ Braucht Eingabe des Shopbetreibers (nicht selbst geändert, da Rechtstexte bzw. 
 - Rückgängig: Kollektion löschen, dann gilt wieder die alphabetische Standardseite.
 
 ## Ruhigere Hauptbilder (27.12.2026, live)
-- Seifenspender aus Travertin und Schlanke Vase aus matter Keramik: neues erstes Bild ohne Maßlinien. Entfernt wurden nur Linien und Zahlen im Hintergrund, das Produkt ist unverändert. Das Original mit den Maßen bleibt als zweites Bild.
+- Seifenspender aus Travertin und Schlanke Vase aus matter Keramik: neues erstes Bild ohne Maßlinien. Entfernt wurden nur Linien und Zahlen im Hintergrund, das Produkt ist unverändert. Das Original mit den Maßen bleibt als zweites Bild. Auch das Variantenbild (Warenkorb) zeigt das ruhige Bild.
 - Offen: Im Foto des Seifenspenders ist oben links schwach ein fremdes Logo zu sehen; Nutzungsrecht mit dem Lieferanten klären oder eigenes Foto machen.
