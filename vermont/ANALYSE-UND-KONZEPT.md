@@ -222,7 +222,7 @@ Braucht Eingabe des Shopbetreibers (nicht selbst geändert, da Rechtstexte bzw. 
 - Warenkorb-Zähler pulsiert kurz nach „In den Warenkorb“ (ein Listener auf cart:added).
 - prefers-reduced-motion: alle neuen Animationen aus.
 
-## Klares Kachel-Design (27.12.2026, gespeichert, noch nicht veröffentlicht)
+## Klares Kachel-Design (27.12.2026, live)
 - Neue Datei `assets/design.css`, geladen nach app.css. Zum Abschalten die eine Zeile in `layout/theme.liquid` entfernen.
 - Überschriften in Inter 600; VERMONT-Schriftzug, Logo und Unterschrift bleiben Cormorant (`--font-serif`).
 - Abschnitte und Bilder als runde Kacheln, Pillen-Knöpfe, Header/Filterleiste/Kaufleiste im Milchglas-Look. Die Rundbögen an Bildern sind damit ersetzt.
