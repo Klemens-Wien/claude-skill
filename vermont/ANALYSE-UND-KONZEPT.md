@@ -235,3 +235,7 @@ Braucht Eingabe des Shopbetreibers (nicht selbst geändert, da Rechtstexte bzw. 
 - Automatische Kollektion „Alle Produkte“ (742583042388, Adresse `/collections/all`, Regel Preis > 0, manuelle Reihenfolge) ersetzt die eingebaute Shopify-Seite.
 - Reihenfolge: Travertin und Keramik, dann Textilien, Holz und Deko, Duft, zuletzt Massage und Gesicht. Neue Produkte kommen automatisch dazu und lassen sich im Admin verschieben.
 - Rückgängig: Kollektion löschen, dann gilt wieder die alphabetische Standardseite.
+
+## Ruhigere Hauptbilder (27.12.2026, live)
+- Seifenspender aus Travertin und Schlanke Vase aus matter Keramik: neues erstes Bild ohne Maßlinien. Entfernt wurden nur Linien und Zahlen im Hintergrund, das Produkt ist unverändert. Das Original mit den Maßen bleibt als zweites Bild.
+- Offen: Im Foto des Seifenspenders ist oben links schwach ein fremdes Logo zu sehen; Nutzungsrecht mit dem Lieferanten klären oder eigenes Foto machen.
