@@ -230,3 +230,8 @@ Braucht Eingabe des Shopbetreibers (nicht selbst geändert, da Rechtstexte bzw. 
 - Produktkarten: warmer Studioton hinter Freistellern (mix-blend-mode: multiply).
 - Footer-Schriftzug mittig (Scroll-Drift entfernt), Cursor-Effekt aus.
 - Sicherung: Theme 212048249172 „VERMONT – Sicherung vor Premium-Pass (20.12.2026)“.
+
+## Sortierung „Alle Produkte“ (27.12.2026, live)
+- Automatische Kollektion „Alle Produkte“ (742583042388, Adresse `/collections/all`, Regel Preis > 0, manuelle Reihenfolge) ersetzt die eingebaute Shopify-Seite.
+- Reihenfolge: Travertin und Keramik, dann Textilien, Holz und Deko, Duft, zuletzt Massage und Gesicht. Neue Produkte kommen automatisch dazu und lassen sich im Admin verschieben.
+- Rückgängig: Kollektion löschen, dann gilt wieder die alphabetische Standardseite.
